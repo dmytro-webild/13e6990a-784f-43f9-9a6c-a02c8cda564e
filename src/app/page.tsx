@@ -84,15 +84,15 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/pensive-man-office_23-2147669292.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pensive-man-office_23-2147669292.jpg?_wi=1",
           imageAlt: "Digital dashboard with business intelligence",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/cool-background-blank-wallpaper-place-your-concept_1194-641481.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/cool-background-blank-wallpaper-place-your-concept_1194-641481.jpg?_wi=1",
           imageAlt: "Abstract global data network",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg?_wi=1",
           imageAlt: "Crunchbase company profile on screen",
         },
         {
@@ -145,7 +145,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/person-looking-finance-graphs_52683-116604.jpg",
             imageAlt: "Investment dashboard on a smartphone",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/pensive-man-office_23-2147669292.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pensive-man-office_23-2147669292.jpg?_wi=2",
           imageAlt: "company search app ui",
         },
         {
@@ -159,7 +159,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-business-concept_53876-33533.jpg",
             imageAlt: "Fundraising tracker on a tablet",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/cool-background-blank-wallpaper-place-your-concept_1194-641481.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/cool-background-blank-wallpaper-place-your-concept_1194-641481.jpg?_wi=2",
           imageAlt: "company search app ui",
         },
         {
@@ -173,7 +173,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/strategy-analysis-planning-vision-business-success-concept_53876-121236.jpg",
             imageAlt: "Market trend analysis on a desktop",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg?_wi=2",
           imageAlt: "company search app ui",
         },
       ]}
