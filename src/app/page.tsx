@@ -122,7 +122,7 @@ export default function LandingPage() {
       ]}
       showStepNumbers={false}
       title="Unlock Powerful Insights & Connections"
-      description="Crunchbase equips you with essential tools to stay ahead, whether you're seeking deals, scouting competitors, or planning strategic growth. Our platform is designed for precision and impact."
+      description="Our platform is meticulously designed for precision and impact, empowering you to consistently outperform competitors and achieve market leadership."
     />
   </div>
 
@@ -241,17 +241,17 @@ export default function LandingPage() {
       description="Have questions or need assistance? Reach out to us, and a Crunchbase expert will be in touch to help you navigate our platform and services."
       inputs={[
         {
-          name: "name",          type: "text",          placeholder: "Your Name",          required: true,
+          name: "name",          type: "text",          placeholder: "Your Name",          required: true
         },
         {
-          name: "email",          type: "email",          placeholder: "Your Email",          required: true,
+          name: "email",          type: "email",          placeholder: "Your Email",          required: true
         },
         {
-          name: "company",          type: "text",          placeholder: "Your Company (Optional)"},
+          name: "company",          type: "text",          placeholder: "Your Company (Optional)"}
       ]}
       textarea={{
         name: "message",        placeholder: "Your Message",        rows: 4,
-        required: true,
+        required: true
       }}
       imageSrc="http://img.b2bpic.net/free-photo/close-up-female-ceo-reviewing-graphs-performance-reports-laptop-working-analysis_482257-136383.jpg"
       imageAlt="Global communication network"
@@ -277,7 +277,7 @@ export default function LandingPage() {
               label: "Data",              href: "#metrics"},
             {
               label: "Pricing",              href: "#"},
-          ],
+          ]
         },
         {
           title: "Solutions",          items: [
@@ -289,7 +289,7 @@ export default function LandingPage() {
               label: "For Corp Dev",              href: "#"},
             {
               label: "For Sales",              href: "#"},
-          ],
+          ]
         },
         {
           title: "Resources",          items: [
@@ -300,8 +300,8 @@ export default function LandingPage() {
             {
               label: "Community",              href: "#"},
             {
-              label: "API",              href: "#"},
-          ],
+              label: "API",              href: "#"}
+          ]
         },
         {
           title: "Company",          items: [
@@ -310,9 +310,9 @@ export default function LandingPage() {
             {
               label: "Careers",              href: "#"},
             {
-              label: "Contact",              href: "#contact"},
-          ],
-        },
+              label: "Contact",              href: "#contact"}
+          ]
+        }
       ]}
       copyrightText="© 2024 Crunchbase. All rights reserved."
     />
